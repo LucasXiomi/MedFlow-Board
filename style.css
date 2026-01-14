@@ -1,0 +1,155 @@
+/* ----------------------------
+   Variáveis de Tema (Hospital)
+   ---------------------------- */
+:root {
+  --primary: #005bb5; /* azul institucional */
+  --accent: #28a745;  /* verde ação */
+  --bg-light: #f7f9fc; /* fundo claro */
+  --text-dark: #2b2b2b; 
+  --text-light: #fff;
+  --radius: 8px;
+  --spacing-base: 1rem;
+  --font-base: 16px;
+}
+
+/* ---------------------------
+   Reset leve (performance)
+   --------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Nunito', sans-serif;
+  font-size: var(--font-base);
+  color: var(--text-dark);
+  background: var(--bg-light);
+  line-height: 1.5;
+}
+
+
+/* --------------------------
+   Tipografia e Hierarquia
+   -------------------------- */
+h1, h2, h3 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: var(--spacing-base);
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: var(--spacing-base);
+}
+
+
+/* --------------------------
+   Layout Base
+   -------------------------- */
+.section {
+  padding: calc(var(--spacing-base) * 3) var(--spacing-base);
+  text-align: center;
+}
+
+/* --------------------------
+   Seção Hero (visual claro)
+   -------------------------- */
+.hero {
+  background: linear-gradient(135deg, #005bb5ee, #008cffdd);
+  color: var(--text-light);
+  padding: calc(var(--spacing-base) * 4) var(--spacing-base);
+}
+
+
+/* --------------------------
+    Cartões Formulário
+   -------------------------- */
+.form-card {
+  max-width: 380px;        /* limitação pra leitura */
+  margin: auto;
+  padding: calc(var(--spacing-base) * 2);
+  background: var(--text-light);
+  border-radius: var(--radius);
+  border: 1px solid #e0e0e0; /* leve, menos pesado que box-shadow */
+}
+
+
+/* --------------------------
+   Tabela de Agendamentos
+   -------------------------- */
+.card-table {
+  width: 100%;
+  border-collapse: collapse; 
+  margin-top: var(--spacing-base);
+  background: var(--text-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* Cabeçalho com legibilidade */
+.card-table thead {
+  background: var(--primary);
+  color: var(--text-light);
+}
+
+/* Células com padding consistente */
+.card-table th,
+.card-table td {
+  padding: var(--spacing-base);
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+/* Linha zebra para melhor leitura de dados */
+.card-table tbody tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+
+/* --------------------------
+   Botoes (ações)
+   -------------------------- */
+.btn-primary {
+  background: var(--primary);
+  color: var(--text-light);
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.btn-success {
+  background: var(--accent);
+  color: var(--text-light);
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* Interação leve (transição rápida, sem GPU pesado) */
+.btn-primary,
+.btn-success {
+  transition: background-timestamp 0.2s ease-in-out;
+}
+.btn-primary:hover,
+.btn-success:hover {
+  opacity: 0.9;
+}
+
+
+/* --------------------------
+   Rodapé
+   -------------------------- */
+footer {
+  text-align: center;
+  padding: var(--spacing-base);
+  background: var(--primary);
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
